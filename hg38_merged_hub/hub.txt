@@ -1,0 +1,5 @@
+hub cellcycle_merged 
+shortLabel cellcycle_merged
+longLabel cellcycle_merged
+genomesFile genomes.txt
+email e.gomez-marin@lms.mrc.ac.uk
